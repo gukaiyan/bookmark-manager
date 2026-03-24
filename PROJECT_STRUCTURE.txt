@@ -1,0 +1,97 @@
+my-project/
+├── bookmarks/                      # 主包
+│   ├── __init__.py                # 版本定义
+│   ├── __main__.py                # 主入口
+│   ├── cli/                       # CLI 层
+│   │   ├── __init__.py
+│   │   ├── main.py               # Click 主程序
+│   │   ├── commands.py           # 所有命令实现
+│   │   └── formatters.py         # 输出格式化
+│   ├── core/                      # 核心逻辑层
+│   │   ├── __init__.py
+│   │   ├── manager.py            # BookmarkManager
+│   │   ├── search.py             # SearchEngine
+│   │   └── validators.py         # 验证器
+│   ├── storage/                   # 存储层
+│   │   ├── __init__.py
+│   │   ├── base.py               # 抽象接口
+│   │   └── json_storage.py       # JSON 实现
+│   ├── models/                    # 数据模型
+│   │   ├── __init__.py
+│   │   └── bookmark.py           # Bookmark 类
+│   ├── exporters/                 # 导出器
+│   │   ├── __init__.py
+│   │   └── markdown.py           # Markdown 导出
+│   ├── importers/                 # 导入器（预留）
+│   │   └── __init__.py
+│   └── utils/                     # 工具函数
+│       ├── __init__.py
+│       ├── id_generator.py       # UUID 生成
+│       ├── datetime_helper.py    # 时间处理
+│       └── file_helper.py        # 文件操作
+│
+├── tests/                         # 测试代码
+│   ├── conftest.py               # pytest 配置
+│   ├── test_models.py            # 模型测试 (13 tests)
+│   ├── test_storage.py           # 存储测试 (15 tests)
+│   ├── test_utils.py             # 工具测试 (10 tests)
+│   ├── test_validators.py        # 验证器测试 (15 tests)
+│   ├── test_search.py            # 搜索测试 (12 tests)
+│   ├── test_manager.py           # 管理器测试 (26 tests)
+│   └── test_cli.py               # CLI 测试 (26 tests)
+│
+├── docs/                          # 文档
+│   ├── PRD.md                    # 产品需求文档
+│   ├── TECH-DESIGN.md            # 技术设计文档
+│   └── CHANGELOG.md              # 版本历史
+│
+├── scripts/                       # 工具脚本
+│   └── (预留)
+│
+├── data/                          # 数据目录（本地测试）
+│   ├── bookmarks.json            # 测试数据
+│   └── backups/                  # 备份
+│
+├── htmlcov/                       # 测试覆盖率报告
+│   └── index.html
+│
+├── venv/                          # 虚拟环境
+│
+├── .pytest_cache/                 # pytest 缓存
+├── bookmark_manager.egg-info/     # 包信息
+│
+├── README.md                      # 完整的项目说明 ★
+├── CONTRIBUTING.md                # 贡献指南
+├── LICENSE                        # MIT 许可证
+├── CHANGELOG.md                   # 版本历史（链接到 docs/）
+├── DELIVERY_CHECKLIST.md          # 交付检查清单 ★
+├── PROJECT_DELIVERY_SUMMARY.md    # 项目交付总结 ★
+├── PROJECT_STRUCTURE.txt          # 本文件
+│
+├── setup.py                       # 安装配置
+├── requirements.txt               # 生产依赖
+├── requirements-dev.txt           # 开发依赖
+├── pyproject.toml                 # 项目配置
+├── Makefile                       # 开发命令
+├── .gitignore                     # Git 忽略规则
+│
+├── install.sh                     # 一键安装脚本 ★
+├── run_tests.sh                   # 测试运行脚本 ★
+├── check_project.sh               # 项目检查脚本 ★
+│
+├── demo_storage.py                # 存储层演示
+├── demo_manager.py                # 管理器演示
+├── demo_cli.sh                    # CLI 演示
+└── test_cli_commands.sh           # CLI 测试脚本
+
+标注说明：
+★ - 本次完善新增/更新的重要文件
+
+统计数据：
+- 总代码行数: ~3400 行
+- 源代码: ~2200 行
+- 测试代码: ~1200 行
+- 测试用例: 117 个
+- 测试覆盖率: 87%
+- Python 文件: ~30 个
+- 文档文件: ~10 个

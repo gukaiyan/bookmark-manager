@@ -1,0 +1,17 @@
+# 包含生产依赖
+-r requirements.txt
+
+# 测试框架
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# 代码格式化
+black>=23.9.0
+isort>=5.12.0
+
+# 类型检查
+mypy>=1.5.0
+
+# 代码质量检查
+flake8>=6.1.0
+pylint>=2.17.0
